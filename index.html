@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Irawo by Aduke</title>
+  <link rel="icon" type="image/png" href="./images/Irawo background remove logo.png">
+  <link rel="stylesheet" href="style.css">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Outfit:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav id="mainNav">
+    <a href="#home" class="nav-logo">
+      <img src="./images/Irawo background remove logo.png" alt="Irawo Logo">
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#story">Our Story</a></li>
+      <li><a href="#collection">Shop</a></li>
+      <li><a href="#founder">Founder</a></li>
+      <li><a href="#services">What We Do</a></li>
+
+      <!-- Mobile Contact Button -->
+      <li class="mobile-contact">
+        <a href="https://wa.me/message/PIUDPLGNMVJ5L1" target="_blank" class="nav-cta">Contact Us</a>
+      </li>
+    </ul>
+    <div class="nav-right">
+      <a href="https://wa.me/message/PIUDPLGNMVJ5L1" target="_blank" class="nav-cta desktop-contact">Contact Us</a>
+      <button class="nav-burger" id="burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <div class="hero-eyebrow"><span>Best Quality Adire Products</span></div>
+      <h1>Dyed by Hand.<br><em>Rooted in</em><br>Culture. Made<br>for You.</h1>
+      <p class="hero-sub">Premium hand-dyed Adire fabrics crafted by generational artisans where every thread carries
+        heritage, identity, and story.</p>
+      <div class="hero-actions">
+        <a href="#collection" class="btn-primary">Shop Now</a>
+        <a href="#story" class="btn-ghost">Our Story</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-img-frame">
+        <img src="./images/Irawo Gemini_Generated_Image_r12kx4r12kx4r12k.png" alt="Irawo Adire Fashion" />
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT WE DO -->
+  <section class="services" id="services">
+    <div class="services-header reveal">
+      <div class="section-label"><span>Our Offerings</span></div>
+      <h2 class="section-title">What We Do</h2>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-icon"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"
+            viewBox="0 0 24 24">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+          </svg></div>
+        <h3>Hand Dyed Textiles</h3>
+        <p>Quality Adire made with care and cultural pride.</p>
+      </div>
+      <div class="service-card reveal" style="transition-delay:0.1s">
+        <div class="service-icon"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"
+            viewBox="0 0 24 24">
+            <path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7" />
+            <path d="M18.5 2.5a2.121 2.121 0 013 3L12 15l-4 1 1-4 9.5-9.5z" />
+          </svg></div>
+        <h3>Custom Orders</h3>
+        <p>From designers to individuals, we bring your ideas to life through storytelling and hand-dyeing techniques.
+        </p>
+      </div>
+      <div class="service-card reveal" style="transition-delay:0.2s">
+        <div class="service-icon"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"
+            viewBox="0 0 24 24">
+            <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" />
+            <circle cx="9" cy="7" r="4" />
+            <path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" />
+          </svg></div>
+        <h3>Creative Collaborations</h3>
+        <p>Workshops, corporate gifting, and projects that celebrate African storytelling through textiles.</p>
+      </div>
+      <div class="service-card reveal" style="transition-delay:0.3s">
+        <div class="service-icon"><svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"
+            viewBox="0 0 24 24">
+            <path
+              d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" />
+          </svg></div>
+        <h3>Ready to Wear</h3>
+        <p>A collection born from tradition, designed for everyday style.</p>
+        <span class="coming-soon">Coming Soon</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- COLLECTION / SHOP -->
+  <section class="collection" id="collection">
+    <div class="collection-header reveal">
+      <div class="section-label"><span>Browse &amp; Shop</span></div>
+      <h2 class="section-title">Our Collections</h2>
+      <p>Select a collection below to explore all pieces. Every item is hand-dyed and made to tell your story.</p>
+    </div>
+
+    <!-- FILTER TABS -->
+    <div class="collection-tabs reveal">
+      <button class="tab-btn active" data-filter="all">All</button>
+      <button class="tab-btn" data-filter="hand-dyed">Hand Dyed Textiles</button>
+      <button class="tab-btn" data-filter="custom">Custom Orders</button>
+      <button class="tab-btn" data-filter="collab">Creative Collaborations</button>
+      <button class="tab-btn" data-filter="rtw">Ready to Wear</button>
+    </div>
+
+    <!-- GRID -->
+    <div class="collection-grid" id="collectionGrid">
+
+      <!-- HAND DYED TEXTILES -->
+      <div class="col-item reveal" data-cat="hand-dyed">
+        <div class="col-img">
+          <img src="./images/Irawo hero Section image.png" alt="Adire Indigo Fabric" loading="lazy" />
+          <span class="col-cat-tag new">New</span>
+          <div class="col-img-overlay"><a href="https://wa.me/message/PIUDPLGNMVJ5L1" target="_blank"
+              class="col-overlay-btn">Order Now</a></div>
+        </div>
+        <div class="col-info">
+          <h3>Hand Dyed Textiles</h3>
+        </div>
+      </div>
+
+      <div class="col-item reveal" data-cat="hand-dyed" style="transition-delay:0.08s">
+        <div class="col-img">
+          <img src="./images/Irawo What we do 2 .png" alt="Resist-Dye Table Textile" loading="lazy" />
+          <div class="col-img-overlay"><a href="https://wa.me/message/PIUDPLGNMVJ5L1" target="_blank"
+              class="col-overlay-btn">Order Now</a></div>
+        </div>
+        <div class="col-info">
+          <h3>Hand Dyed Textiles</h3>
+        </div>
+      </div>
+
+      <div class="col-item reveal" data-cat="hand-dyed" style="transition-delay:0.16s">
+        <div class="col-img">
+          <img src="./images/Irawo What we do 2 (1).png" alt="Tie-Dye Adire Bolt" loading="lazy" />
+          <div class="col-img-overlay"><a href="https://wa.me/message/PIUDPLGNMVJ5L1" target="_blank"
+              class="col-overlay-btn">Order Now</a></div>
+        </div>
+        <div class="col-info">
+          <h3>Hand Dyed Textiles</h3>
+        </div>
+      </div>
+
+      <!-- CUSTOM ORDERS -->
+      <div class="col-item reveal" data-cat="custom">
+        <div class="col-img">
+          <img src="./images/Irawo Gemini_Generated_Image.png" alt="Story Scarf" loading="lazy" />
+          <span class="col-cat-tag">Bestseller</span>
+          <div class="col-img-overlay"><a href="https://wa.me/message/PIUDPLGNMVJ5L1" target="_blank"
+              class="col-overlay-btn">Order Now</a></div>
+        </div>
+        <div class="col-info">
+          <h3>Custom Order</h3>
+        </div>
+      </div>
+
+      <div class="col-item reveal" data-cat="custom" style="transition-delay:0.08s">
+        <div class="col-img">
+          <img src="./images/Irawo Gemini_Generated_Image_gszc3mgszc3mgszc.png" alt="Bespoke Adire Dress"
+            loading="lazy" />
+          <span class="col-cat-tag new">New</span>
+          <div class="col-img-overlay"><a href="https://wa.me/message/PIUDPLGNMVJ5L1" target="_blank"
+              class="col-overlay-btn">Order Now</a></div>
+        </div>
+        <div class="col-info">
+          <h3>Custom Order</h3>
+        </div>
+      </div>
+
+      <div class="col-item reveal" data-cat="custom" style="transition-delay:0.16s">
+        <div class="col-img">
+          <img src="./images/Irawo Gemini_Generated_Image_pkb5xopkb5xopkb5.png" alt="Custom Co-ord Set"
+            loading="lazy" />
+          <div class="col-img-overlay"><a href="https://wa.me/message/PIUDPLGNMVJ5L1" target="_blank"
+              class="col-overlay-btn">Order Now</a></div>
+        </div>
+        <div class="col-info">
+          <h3>Custom Order</h3>
+        </div>
+      </div>
+
+      <!-- CREATIVE COLLABORATIONS -->
+      <div class="col-item reveal" data-cat="collab">
+        <div class="col-img">
+          <img src="./images/Irawo What we do - Ready to wear.png" alt="Corporate Gift Set" loading="lazy" />
+          <div class="col-img-overlay"><a href="https://wa.me/message/PIUDPLGNMVJ5L1" target="_blank"
+              class="col-overlay-btn">Enquire</a></div>
+        </div>
+        <div class="col-info">
+          <h3>Creative Collaboration</h3>
+        </div>
+      </div>
+
+      <div class="col-item reveal" data-cat="collab" style="transition-delay:0.08s">
+        <div class="col-img">
+          <img src="./images/Irawo Creative Collaborations.png" alt="Workshop Experience" loading="lazy" />
+          <div class="col-img-overlay"><a href="https://wa.me/message/PIUDPLGNMVJ5L1" target="_blank"
+              class="col-overlay-btn">Enquire</a></div>
+        </div>
+        <div class="col-info">
+          <h3>Creative Collaboration</h3>
+        </div>
+      </div>
+
+      <div class="col-item reveal" data-cat="collab" style="transition-delay:0.16s">
+        <div class="col-img">
+          <img src="./images/Irawo design of the week 1.png" alt="Wedding Package" loading="lazy" />
+          <span class="col-cat-tag">Popular</span>
+          <div class="col-img-overlay"><a href="https://wa.me/message/PIUDPLGNMVJ5L1" target="_blank"
+              class="col-overlay-btn">Enquire</a></div>
+        </div>
+        <div class="col-info">
+          <h3>Creative Collaboration</h3>
+        </div>
+      </div>
+
+      <!-- READY TO WEAR -->
+      <div class="col-item reveal" data-cat="rtw">
+        <div class="col-img" style="position:relative;">
+          <img src="./images/Irawo design of the week 2.png" alt="RTW Coming Soon" loading="lazy"
+            style="filter:grayscale(30%);" />
+          <div
+            style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(46,33,24,0.35);">
+            <span
+              style="font-size:0.7rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--white);font-weight:600;background:var(--gold);padding:0.4rem 1rem;">Coming
+              Soon</span>
+          </div>
+        </div>
+        <div class="col-info">
+          <h3>RTW Signature Dress</h3>
+        </div>
+      </div>
+
+      <div class="col-item reveal" data-cat="rtw" style="transition-delay:0.08s">
+        <div class="col-img" style="position:relative;">
+          <img src="./images/Irawo Copilot_20250930_173124.png" alt="RTW Blouse" loading="lazy"
+            style="filter:grayscale(30%);" />
+          <div
+            style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(46,33,24,0.35);">
+            <span
+              style="font-size:0.7rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--white);font-weight:600;background:var(--gold);padding:0.4rem 1rem;">Coming
+              Soon</span>
+          </div>
+        </div>
+        <div class="col-info">
+          <h3>RTW Adire Blouse</h3>
+        </div>
+      </div>
+
+      <div class="col-item reveal" data-cat="rtw" style="transition-delay:0.16s">
+        <div class="col-img" style="position:relative;">
+          <img src="./images/Irawo Copilot_20250930_173258 (1).png" alt="RTW Wrap Skirt" loading="lazy"
+            style="filter:grayscale(30%);" />
+          <div
+            style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(46,33,24,0.35);">
+            <span
+              style="font-size:0.7rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--white);font-weight:600;background:var(--gold);padding:0.4rem 1rem;">Coming
+              Soon</span>
+          </div>
+        </div>
+        <div class="col-info">
+          <h3>RTW Wrap Skirt</h3>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="shop-cta-wrap reveal">
+      <a href="https://wa.me/message/PIUDPLGNMVJ5L1" target="_blank" class="btn-primary">Order on WhatsApp →</a>
+    </div>
+  </section>
+
+  <!-- OUR STORY -->
+  <section class="story" id="story">
+    <div class="story-text">
+      <div class="section-label reveal"><span>Who We Are</span></div>
+      <h2 class="section-title reveal">Our Story</h2>
+      <div class="story-body reveal">
+        <p>We started in 2020 with one bride and the need to tell childhood stories with souvenir scarfs for a wedding,
+          and since then we have continued to evolve. One thing has remained the same; our belief that <strong>fabrics
+          should do more than look good</strong> they should hold meaning, tell your story and celebrate African
+          craftsmanship.</p>
+        <p>From that first commission to today, our fabrics have travelled across three continents, and our heart
+          remains the same; to serve Africans, by root or by heart, who desire a connection to heritage and a beautiful
+          way to express their identity.</p>
+        <p>Our hand-dyed Adire fabrics are a celebration of culture, creativity, and identity, and we work closely with
+          <strong>generational-dyers across three hub states in Nigeria</strong> to make this happen.</p>
+        <p>In the past year alone, we've empowered women with creative and tech skills because we believe
+          <strong>fashion should uplift people, not just dress them.</strong> Our commitment to SDG 5, 8, and 12 shows
+          in how we create, who we collaborate with, and the stories each piece carries.</p>
+        <p><em>We are storytellers, and we're honoured to help you tell yours.</em></p>
+      </div>
+      <div class="story-stat reveal">
+        <div class="stat-item"><strong>2020</strong><span>Founded</span></div>
+        <div class="stat-item"><strong>3+</strong><span>Hub States</span></div>
+        <div class="stat-item"><strong>SDG</strong><span>5, 8 &amp; 12</span></div>
+      </div>
+    </div>
+    <div class="story-visual reveal">
+      <div class="story-img-wrap">
+        <img src="./images/Irawo Gemini_Generated_Image.png" alt="Irawo Story" />
+      </div>
+    </div>
+  </section>
+
+  <!-- FOUNDER -->
+  <section class="founder" id="founder">
+    <div class="founder-inner">
+      <div class="founder-img-col reveal">
+        <div class="founder-img-wrap">
+          <div class="founder-img-placeholder">
+            <img src="./images/Headshot - Ayomide Oduniyi.jpg.jpeg" alt="founder image" srcset="">
+          </div>
+        </div>
+        <div class="founder-corner"></div>
+      </div>
+      <div class="founder-text">
+        <div class="section-label reveal"><span>Meet the Founder</span></div>
+        <h2 class="section-title reveal">Ayomide Oduniyi</h2>
+        <p class="founder-role reveal">CEO &amp; Creative Director</p>
+        <!-- <div class="founder-bio reveal">
+          <p>Ayomide Oduniyi is the visionary behind Irawo by Aduke — a brand born from a deep love for African identity, textile artistry, and community. With a mission rooted in culture and impact, she built Irawo from a single wedding commission into a movement that spans continents.</p>
+          <p>Her work bridges the gap between <strong>generational craft and modern storytelling</strong>, ensuring that each piece of Adire fabric carries not just beauty, but meaning. She collaborates closely with dyers across Nigeria's textile hubs, investing in their livelihoods and keeping ancestral techniques alive.</p>
+          <p>Ayomide's commitment to <strong>SDG 5, 8, and 12</strong> is woven into every fabric, every hire, and every story Irawo helps tell. She believes fashion is a vehicle for dignity, identity, and economic empowerment.</p>
+        </div>
+        <div class="founder-quote reveal">
+          <p>"Fabrics should do more than look good — they should hold meaning, tell your story, and celebrate African craftsmanship."</p>
+        </div> -->
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="cta-eyebrow reveal"><span>Join the Movement</span></div>
+    <h2 class="reveal">Wear your story.<br><em>Share the culture.</em></h2>
+    <p class="cta-tagline reveal">Support Local Artisans.</p>
+    <p class="cta-sub reveal">Become an Irawo Royal Today.</p>
+    <a href="https://wa.me/message/PIUDPLGNMVJ5L1" target="_blank" class="btn-cta reveal">Shop Now</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="./images/Irawo background remove logo.png" alt="Irawo by Aduke" class="footer-logo" />
+        <p>Premium hand-dyed Adire fabrics. Rooted in culture, crafted for you. Where every thread tells a story.</p>
+        <div class="footer-social">
+          <a href=" https://www.instagram.com/irawobyaduke?igsh=dHZwZnVlMGFid3J0" target="_blank" class="social-link"
+            aria-label="Instagram">
+            <svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24">
+              <path
+                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+            </svg>
+          </a>
+          <a href="https://www.linkedin.com/company/irawo-by-aduke/" target="_blank" class="social-link"
+            aria-label="LinkedIn">
+            <svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24">
+              <path
+                d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+            </svg>
+          </a>
+          <a href="https://www.facebook.com/share/17coJa344R/" target="_blank" class="social-link"
+            aria-label="Facebook">
+            <svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24">
+              <path
+                d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Collections</h4>
+        <ul>
+          <li><a href="#collection">Hand Dyed Textiles</a></li>
+          <li><a href="#collection">Custom Orders</a></li>
+          <li><a href="#collection">Creative Collaborations</a></li>
+          <li><a href="#collection">Ready to Wear</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Get In Touch</h4>
+        <div class="footer-contact-item">
+          <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+            <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0118 0z" />
+            <circle cx="12" cy="10" r="3" />
+          </svg>
+          <span>3 Idofian street, Ikosi Oke, Lagos, Nigeria</span>
+        </div>
+        <div class="footer-contact-item">
+          <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="10" />
+            <polyline points="12 6 12 12 16 14" />
+          </svg>
+          <span>Mon–Fri: 9am – 6pm · Sat: 10am – 5pm</span>
+        </div>
+        <div class="footer-contact-item">
+          <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+            <polyline points="22,6 12,13 2,6" />
+          </svg>
+          <a href="mailto:support@irawobyaduke.com.ng"
+            style="color:rgba(255,255,255,0.5);text-decoration:none;">support@irawobyaduke.com.ng</a>
+        </div>
+        <div class="footer-contact-item">
+          <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+            <path
+              d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.12 9.5a19.79 19.79 0 01-3-8.63A2 2 0 012.1 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 9.91a16 16 0 006.29 6.29l1.28-1.28a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z" />
+          </svg>
+          <a href="tel:+2349012863173" style="color:rgba(255,255,255,0.5);text-decoration:none;">+234 901 286 3173</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>Copyright &copy; 2026 | Irawo by Aduke</span>
+      <a href="#" style="color:rgba(255,255,255,0.4);text-decoration:none;font-size:0.75rem;">Privacy Policy</a>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+
+</html>
