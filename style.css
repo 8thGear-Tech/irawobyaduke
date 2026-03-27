@@ -1041,8 +1041,8 @@ footer {
 @media (max-width: 420px) {
   .hero {
     min-height: auto;        /* remove excessive height */
-    padding-top: 110px;       /* reduce top space */
-    padding-bottom: 50px;    /* control bottom space */
+    padding-top: 140px;       /* reduce top space */
+    padding-bottom: 80px;    /* control bottom space */
   }
   .hero-text {
     max-width: 100%;
