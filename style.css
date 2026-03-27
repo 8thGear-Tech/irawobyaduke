@@ -911,6 +911,25 @@ footer {
 
 /* RESPONSIVE */
 @media (max-width: 960px) {
+  nav {
+    padding: 0.45rem 5%;
+  }
+  .nav-logo img {
+    height: 64px;
+  }
+  .nav-right {
+    gap: 0.65rem;
+  }
+  .nav-cta {
+    padding: 0.5rem 1.1rem;
+    font-size: 0.68rem;
+  }
+  .nav-burger {
+    padding: 2px;
+  }
+  .nav-burger span {
+    width: 20px;
+  }
   .nav-links .nav-cta {
     display: inline-block;
     margin-top: 10px;
@@ -929,6 +948,7 @@ footer {
     text-align: center;
     margin-top: 10px;
   }
+
   .nav-links {
     display: none;
     flex-direction: column;
@@ -1015,5 +1035,41 @@ footer {
   .tab-btn {
     padding: 0.55rem 1.1rem;
     font-size: 0.68rem;
+  }
+}
+
+@media (max-width: 420px) {
+  .hero {
+    min-height: auto;        /* remove excessive height */
+    padding-top: 110px;       /* reduce top space */
+    padding-bottom: 50px;    /* control bottom space */
+  }
+  .hero-text {
+    max-width: 100%;
+  }
+  .hero h1 {
+    font-size: 2.2rem;       /* smaller heading */
+    line-height: 1.15;
+  }
+  .hero-sub {
+    font-size: 0.9rem;
+    margin-top: 0.9rem;
+  }
+  .hero-actions {
+    margin-top: 1.3rem;
+    gap: 0.6rem;
+    flex-direction: column;  /* stack buttons */
+  }
+  .btn-primary,
+  .btn-ghost {
+    width: 100%;
+    text-align: center;
+    padding: 0.7rem 1rem;
+    font-size: 0.68rem;
+  }
+    .services {
+    min-height: auto;        
+    padding-top: 90px;       
+    padding-bottom: 50px;  
   }
 }
